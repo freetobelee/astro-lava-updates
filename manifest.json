@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "apk": {
-    "versionName": "0.2.28",
-    "versionCode": 30,
-    "url": "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/apk/astro-lava-v0.2.28.apk",
+    "versionName": "0.2.29",
+    "versionCode": 31,
+    "url": "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/apk/astro-lava-v0.2.29.apk",
     "urls": [
-      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/apk/astro-lava-v0.2.28.apk",
-      "https://freetobelee.github.io/astro-lava-updates/apk/astro-lava-v0.2.28.apk",
-      "http://lava.local:8080/updates/apk/astro-lava-v0.2.28.apk"
+      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/apk/astro-lava-v0.2.29.apk",
+      "https://freetobelee.github.io/astro-lava-updates/apk/astro-lava-v0.2.29.apk",
+      "http://lava.local:8080/updates/apk/astro-lava-v0.2.29.apk"
     ],
-    "sha256": "67c075b4516fe3847292569fa5234e14d04060ef22af6462e079dd6fe1545c11",
-    "size": 1721765
+    "sha256": "fd298ce450bb39cff8a6e4c9d0a841715eda079bccbe2ccf94b189daee0f845f",
+    "size": 1723554
   },
   "content": {
-    "version": "1.8.0",
-    "versionCode": 30,
-    "url": "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.8.0.zip",
+    "version": "1.8.1",
+    "versionCode": 31,
+    "url": "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.8.1.zip",
     "urls": [
-      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.8.0.zip",
-      "https://freetobelee.github.io/astro-lava-updates/content/content-1.8.0.zip",
-      "http://lava.local:8080/updates/content/content-1.8.0.zip"
+      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.8.1.zip",
+      "https://freetobelee.github.io/astro-lava-updates/content/content-1.8.1.zip",
+      "http://lava.local:8080/updates/content/content-1.8.1.zip"
     ],
-    "sha256": "e7ac766fc1ac291eb506d52d7cd8684e975eb5d80f040a6bb4a9d75fa4116d38",
-    "size": 56148,
-    "minApkVersionCode": 30
+    "sha256": "bfba91bbcb43528107a8abfc2f2eca9240d3282c811548e18115a1ecab935f88",
+    "size": 56832,
+    "minApkVersionCode": 31
   }
 }
