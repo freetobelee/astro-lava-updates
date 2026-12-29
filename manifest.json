@@ -14,17 +14,17 @@
     "size": 1750872
   },
   "content": {
-    "version": "1.10.1",
-    "versionCode": 34,
-    "url": "https://github.com/freetobelee/astro-lava-updates/releases/download/content-1.10.1/content-1.10.1.zip",
+    "version": "1.11.0",
+    "versionCode": 35,
+    "url": "https://github.com/freetobelee/astro-lava-updates/releases/download/content-1.11.0/content-1.11.0.zip",
     "urls": [
-      "https://github.com/freetobelee/astro-lava-updates/releases/download/content-1.10.1/content-1.10.1.zip",
-      "https://freetobelee.github.io/astro-lava-updates/content/content-1.10.1.zip",
-      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.10.1.zip",
-      "http://lava.local:8080/updates/content/content-1.10.1.zip"
+      "https://github.com/freetobelee/astro-lava-updates/releases/download/content-1.11.0/content-1.11.0.zip",
+      "https://freetobelee.github.io/astro-lava-updates/content/content-1.11.0.zip",
+      "https://raw.githubusercontent.com/freetobelee/astro-lava-updates/main/content/content-1.11.0.zip",
+      "http://lava.local:8080/updates/content/content-1.11.0.zip"
     ],
-    "sha256": "173ce29fc68f3208938b614aea096db0e0a15bbbc99f5c5635cfaea618c7bac3",
-    "size": 65115,
+    "sha256": "066dcd0dd3029e11217e5c5e9abe49c3e1c7b41fa3e0f1cd429427ab80f92d2b",
+    "size": 66431,
     "minApkVersionCode": 5
   }
 }
